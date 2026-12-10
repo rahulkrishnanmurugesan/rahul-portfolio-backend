@@ -7,9 +7,9 @@ const router  = express.Router();
  */
 router.get('/', (_req, res) => {
   res.status(200).json({
-    success: true,
-    status:  'ok',
-    service: 'rahul-portfolio-backend',
+    success:   true,
+    message:   'Backend is running',
+    service:   'rahul-portfolio-backend',
     timestamp: new Date().toISOString(),
   });
 });
