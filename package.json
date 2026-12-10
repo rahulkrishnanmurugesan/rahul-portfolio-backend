@@ -1,0 +1,22 @@
+{
+  "name": "rahul-portfolio-backend",
+  "version": "1.0.0",
+  "description": "REST API backend for Rahul Krishnan's DevOps portfolio",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["devops", "portfolio", "api"],
+  "author": "Rahul Krishnan",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
